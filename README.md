@@ -346,3 +346,58 @@ The current implementation validates network peering status rather than actual w
 Cloud Engineering | Linux Systems Administration | Infrastructure as Code
 
 [GitHub Profile](https://github.com/onyinye-molokwu)
+
+---
+
+## Visual Deployment Evidence
+
+### 1. Azure Resource Groups
+Dedicated resource groups for hub, production and development environments.
+
+![Resource Groups](docs/screenshots/01-resource-groups.png)
+
+### 2. Virtual Networks
+Three dedicated virtual networks supporting network segmentation.
+
+![Virtual Networks](docs/screenshots/02-virtual-networks.png)
+
+### 3. Hub-and-Spoke Network Peering
+Connected virtual network peerings between the hub and spoke environments.
+
+![VNet Peering](docs/screenshots/03-vnet-peering.png)
+
+### 4. Network Security
+Explicit inbound internet traffic restrictions using Network Security Groups.
+
+![Network Security](docs/screenshots/04-network-security.png)
+
+### 5. Azure Policy and Governance
+Resource location restrictions and public IP creation prevention.
+
+![Azure Policy](docs/screenshots/05-azure-policy.png)
+
+### 6. Managed Identity and RBAC
+Scoped Reader permissions across the landing zone resource groups.
+
+![Managed Identity](docs/screenshots/06-managed-identity-rbac.png)
+
+### 7. Centralized Monitoring
+Azure Log Analytics workspace for centralized operational visibility.
+
+![Log Analytics](docs/screenshots/07-log-analytics.png)
+
+### 8. Diagnostic Settings
+Subscription activity logging configured to use the centralized workspace.
+
+![Diagnostic Settings](docs/screenshots/08-diagnostic-settings.png)
+
+### 9. GitHub Actions
+Automated Terraform formatting and configuration validation.
+
+![GitHub Actions](docs/screenshots/09-github-actions.png)
+
+### 10. Terraform Deployment Validation
+Post-deployment validation confirming zero detected configuration drift.
+
+![Terraform Validation](docs/screenshots/10-terraform-validation.png)
+
